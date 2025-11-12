@@ -6,7 +6,7 @@ setup(
     name="pruebaqff",
     version="0.1.8",
     description="ECC2025",
-    url="https://github.com/MIROptics/ECC2025",
+    url="https://github.com/mauricio-alexis-casanova-valdenegro/pruebaqff",
     author="Mauricio Casanova",
     author_email="mauricio.casanova.v@gmail.com",
     license="Apache 2.0",
@@ -29,3 +29,4 @@ setup(
         "qiskit_finance",
     ],
 )
+
